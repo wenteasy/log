@@ -456,6 +456,13 @@ slog の出口に流れるので、こちらは渡さなくても入る（ikkyok
 | `github.com/secondarykey/aibow`（`aibow/log`） | ライブラリとしても使われる。ひな形 + `SetLogger`・`Options` の `Root`（全体のレベル。exe は Notice）と `KeepDays`（古いファイルの片付け。exe は 10 日）・`CatchCrash`。`wails3 dev` はコンソール、exe は `%APPDATA%\aibow\logs` |
 | binder（`binder/log`） | アプリだけ。出す関数を変数で指す形（`Info` なども printf の形。ひな形とは違う。`log/TODO.md`）。一時フォルダのファイル |
 
+## v0.4.1 での変更（v0.4.0 から）
+
+コードは v0.4.0 と同じ。
+
+- v0.4.0 のタグを公開したあとに別のコミット（README の直し）へ付け直したため、モジュールプロキシを通さずに
+  v0.4.0 を取ると go.sum と合わず `checksum mismatch`（SECURITY ERROR）になる。v0.4.1 を使うこと
+
 ## v0.4.0 での変更（v0.3.3 から）
 
 互換は壊していない（足しただけ）。
