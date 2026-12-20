@@ -492,3 +492,7 @@ slog の出口に流れるので、こちらは渡さなくても入る（ikkyok
 - `RollingFileWriter`: `None` で panic する不具合・区切りの文言の取り違え・区切りの行が次の行と繋がる不具合を直した。
   並行に書いてよくなった。ディレクトリを作る。`SetPrefix` / `Path` / `DisableMarkers` を足した
 - `golang.org/x/xerrors` をやめた
+
+## ライセンス
+
+[MIT](LICENSE)
